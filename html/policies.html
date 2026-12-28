@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-<!-- Created by GNU Texinfo 7.3, https://www.gnu.org/software/texinfo/ -->
+<!-- Created by GNU Texinfo 7.2, https://www.gnu.org/software/texinfo/ -->
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>CRAN Repository Policy</title>
@@ -15,6 +15,7 @@
 <link href="#Top" rel="start" title="Top">
 <link href="#Preamble" rel="next" title="Preamble">
 <style type="text/css">
+<!--
 a.copiable-link {visibility: hidden; text-decoration: none; line-height: 0em}
 div.center {text-align:center}
 h3.subtitle {text-align:right}
@@ -52,6 +53,7 @@ p {
     margin-bottom: 1.2ex;
 }
 
+-->
 </style>
 
 
@@ -59,27 +61,31 @@ p {
 
 <body lang="en">
 <h1 class="title">CRAN Repository Policy</h1>
-<h3 class="subtitle">Version $Revision: 6985 $</h3>
+<h3 class="subtitle">Version $Revision: 7036 $</h3>
 <strong class="author">CRAN Repository Maintainers</strong><br>
 <hr>
 
 
 
 
-<div class="center">Version $Revision: 6985 $
+<div class="center">Version $Revision: 7036 $
 </div>
 <div class="center"><b class="b">CRAN Repository Maintainers</b>
 </div>
-<a class="node-id" id="Top"></a><p class="nav-panel">
-<span class="nav-button"><span class="nav-label">Next: </span><span class="nav-link"><a href="#Preamble" rel="next">Preamble</a></span></span><span class="nav-button"> &nbsp; </span></p>
+<a class="node-id" id="Top"></a><div class="nav-panel">
+<p>
+Next: <a href="#Preamble" accesskey="n" rel="next">Preamble</a> &nbsp; </p>
+</div>
 <h1 class="node"><span>Top<a class="copiable-link" href="#Top"> &para;</a></span></h1>
 
 
 
 <hr>
 <div class="unnumbered-level-extent" id="Preamble">
-<p class="nav-panel">
-<span class="nav-button"><span class="nav-label">Next: </span><span class="nav-link"><a href="#Source-packages" rel="next">Source packages</a></span></span>, <span class="nav-button"><span class="nav-label">Previous: </span><span class="nav-link"><a href="#Top" rel="prev">Top</a></span></span>, <span class="nav-button"><span class="nav-label">Up: </span><span class="nav-link"><a href="#Top" rel="up">Top</a></span></span><span class="nav-button"> &nbsp; </span></p>
+<div class="nav-panel">
+<p>
+Next: <a href="#Source-packages" accesskey="n" rel="next">Source packages</a>, Previous: <a href="#Top" accesskey="p" rel="prev">Top</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; </p>
+</div>
 <h2 class="unnumbered" id="Preamble-1"><span>Preamble<a class="copiable-link" href="#Preamble-1"> &para;</a></span></h2>
 
 <p>This document describes the policies in place for the
@@ -116,8 +122,10 @@ and not to members of the team, in plain text ASCII and not HTML.
 <hr>
 </div>
 <div class="unnumbered-level-extent" id="Source-packages">
-<p class="nav-panel">
-<span class="nav-button"><span class="nav-label">Next: </span><span class="nav-link"><a href="#Binary-packages" rel="next">Binary packages</a></span></span>, <span class="nav-button"><span class="nav-label">Previous: </span><span class="nav-link"><a href="#Preamble" rel="prev">Preamble</a></span></span>, <span class="nav-button"><span class="nav-label">Up: </span><span class="nav-link"><a href="#Top" rel="up">Top</a></span></span><span class="nav-button"> &nbsp; </span></p>
+<div class="nav-panel">
+<p>
+Next: <a href="#Binary-packages" accesskey="n" rel="next">Binary packages</a>, Previous: <a href="#Preamble" accesskey="p" rel="prev">Preamble</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; </p>
+</div>
 <h2 class="unnumbered" id="Source-packages-1"><span>Source packages<a class="copiable-link" href="#Source-packages-1"> &para;</a></span></h2>
 
 <ul class="itemize mark-bullet">
@@ -208,6 +216,10 @@ to change a package&rsquo;s name.
 accompanied by the written agreement of the previous maintainer
 (unless the package has been formally orphaned).
 </p>
+</li><li>It is not acceptable to submit more than two new packages 
+per author or maintainer to CRAN within 30 days. Functionality of one 
+field should be carefully consolidated within one package.
+
 </li><li>Packages on which a CRAN package depends should be available from a
 standard repository.  The strong dependencies (i.e., packages listed in
 the &lsquo;<samp class="samp">Depends</samp>&rsquo;, &lsquo;<samp class="samp">Imports</samp>&rsquo; or &lsquo;<samp class="samp">LinkingTo</samp>&rsquo; fields) should be
@@ -392,8 +404,10 @@ sufficiently large timeout is set.
 <hr>
 </div>
 <div class="unnumbered-level-extent" id="Binary-packages">
-<p class="nav-panel">
-<span class="nav-button"><span class="nav-label">Next: </span><span class="nav-link"><a href="#Submission" rel="next">Submission</a></span></span>, <span class="nav-button"><span class="nav-label">Previous: </span><span class="nav-link"><a href="#Source-packages" rel="prev">Source packages</a></span></span>, <span class="nav-button"><span class="nav-label">Up: </span><span class="nav-link"><a href="#Top" rel="up">Top</a></span></span><span class="nav-button"> &nbsp; </span></p>
+<div class="nav-panel">
+<p>
+Next: <a href="#Submission" accesskey="n" rel="next">Submission</a>, Previous: <a href="#Source-packages" accesskey="p" rel="prev">Source packages</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; </p>
+</div>
 <h2 class="unnumbered" id="Binary-packages-1"><span>Binary packages<a class="copiable-link" href="#Binary-packages-1"> &para;</a></span></h2>
 
 <p>Policies for when a (Windows or macOS) binary package will be distributed:
@@ -431,8 +445,10 @@ addresses &lsquo;<samp class="samp"><var class="var">First.Lastname</var>@R-proj
 <hr>
 </div>
 <div class="unnumbered-level-extent" id="Submission">
-<p class="nav-panel">
-<span class="nav-button"><span class="nav-label">Next: </span><span class="nav-link"><a href="#Re_002dsubmission" rel="next">Re-submission</a></span></span>, <span class="nav-button"><span class="nav-label">Previous: </span><span class="nav-link"><a href="#Binary-packages" rel="prev">Binary packages</a></span></span>, <span class="nav-button"><span class="nav-label">Up: </span><span class="nav-link"><a href="#Top" rel="up">Top</a></span></span><span class="nav-button"> &nbsp; </span></p>
+<div class="nav-panel">
+<p>
+Next: <a href="#Re_002dsubmission" accesskey="n" rel="next">Re-submission</a>, Previous: <a href="#Binary-packages" accesskey="p" rel="prev">Binary packages</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; </p>
+</div>
 <h2 class="unnumbered" id="Submission-1"><span>Submission<a class="copiable-link" href="#Submission-1"> &para;</a></span></h2>
 
 <p>When submitting a package to CRAN you should use the submission form at
@@ -511,8 +527,10 @@ few days) and you have not received a reply from a CRAN maintainer.
 <hr>
 </div>
 <div class="unnumbered-level-extent" id="Re_002dsubmission">
-<p class="nav-panel">
-<span class="nav-button"><span class="nav-label">Previous: </span><span class="nav-link"><a href="#Submission" rel="prev">Submission</a></span></span>, <span class="nav-button"><span class="nav-label">Up: </span><span class="nav-link"><a href="#Top" rel="up">Top</a></span></span><span class="nav-button"> &nbsp; </span></p>
+<div class="nav-panel">
+<p>
+Previous: <a href="#Submission" accesskey="p" rel="prev">Submission</a>, Up: <a href="#Top" accesskey="u" rel="up">Top</a> &nbsp; </p>
+</div>
 <h2 class="unnumbered" id="Re_002dsubmission-1"><span>Re-submission<a class="copiable-link" href="#Re_002dsubmission-1"> &para;</a></span></h2>
 
 <p>Re-submission is done in the same way as submission, using the &lsquo;Optional

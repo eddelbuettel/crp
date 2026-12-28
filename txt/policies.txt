@@ -3,13 +3,13 @@
 
                              CRAN Repository Policy
 
-  Version $Revision: 6985 $
+  Version $Revision: 7036 $
 
    CRAN Repository Maintainers
 
      ----------------------------------------------------------------------
 
-   Version $Revision: 6985 $
+   Version $Revision: 7036 $
    CRAN Repository Maintainers
 
    Next: Preamble  
@@ -139,6 +139,9 @@ Source packages ¶
        accompanied by the written agreement of the previous maintainer
        (unless the package has been formally orphaned).
 
+     * It is not acceptable to submit more than two new packages per author
+       or maintainer to CRAN within 30 days. Functionality of one field
+       should be carefully consolidated within one package.
      * Packages on which a CRAN package depends should be available from a
        standard repository. The strong dependencies (i.e., packages listed in
        the ‘Depends’, ‘Imports’ or ‘LinkingTo’ fields) should be available
